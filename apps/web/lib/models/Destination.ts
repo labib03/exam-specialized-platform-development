@@ -214,7 +214,6 @@ const DestinationSchema = new Schema<IDestination>(
 // Indexes
 DestinationSchema.index({ location: '2dsphere' });
 DestinationSchema.index({ category: 1, region: 1, rating: -1 });
-DestinationSchema.index({ slug: 1 }, { unique: true });
 
 export const Destination: Model<IDestination> =
   mongoose.models.Destination ||

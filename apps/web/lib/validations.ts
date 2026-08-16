@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { DESTINATION_CATEGORIES, USER_CATEGORIES } from './models';
+import { DESTINATION_CATEGORIES, USER_CATEGORIES } from './constants';
 
 // Helper for validating MongoDB ObjectId (24 hex characters)
 export const objectIdSchema = z
