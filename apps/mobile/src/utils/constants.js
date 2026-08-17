@@ -1,7 +1,10 @@
 import { Platform } from 'react-native';
 import Constants from 'expo-constants';
 
-// Get LAN IP from Expo packager hostUri (e.g. 192.168.1.10:8081 -> 192.168.1.10)
+// Production Vercel API Endpoint
+export const PRODUCTION_API_URL = 'https://nusantara-guide.vercel.app/api/v1';
+
+// Get LAN IP fallback if needed for local testing
 const getHostIp = () => {
   const hostUri =
     Constants.expoConfig?.hostUri ||
@@ -14,11 +17,8 @@ const getHostIp = () => {
   return Platform.OS === 'android' ? '10.0.2.2' : 'localhost';
 };
 
-const hostIp = getHostIp();
-
-export const API_BASE_URL = __DEV__
-  ? `http://${hostIp}:3000/api/v1`
-  : 'https://nusantara-guide.vercel.app/api/v1';
+// Set default API base URL to production Vercel deployment
+export const API_BASE_URL = PRODUCTION_API_URL;
 
 export const PILLAR_COLORS = {
   Wisata: {
@@ -60,6 +60,21 @@ export const REGIONS = [
   'Sulawesi Selatan',
   'Sumatera Barat',
   'Nusa Tenggara Timur',
+  'Jawa Tengah',
+  'Jawa Timur',
+  'Jawa Barat',
+  'Sumatera Utara',
+  'Sumatera Selatan',
+  'Aceh',
+  'Kalimantan Barat',
+  'Kalimantan Tengah',
+  'Kalimantan Selatan',
+  'Kalimantan Timur',
+  'Sulawesi Utara',
+  'Sulawesi Tenggara',
+  'Maluku',
+  'Papua',
+  'Papua Barat Daya',
 ];
 
 export function formatRupiah(amount) {
