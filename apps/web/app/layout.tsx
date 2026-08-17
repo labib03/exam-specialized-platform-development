@@ -17,6 +17,11 @@ export const metadata: Metadata = {
   title: 'NusantaraGuide - Eksplorasi Wisata, Kuliner & Budaya Indonesia',
   description:
     'Platform kurasi destinasi wisata, kuliner legendaris, akomodasi, dan cagar budaya Nusantara dengan rekomendasi cerdas dan peta interaktif.',
+  icons: {
+    icon: '/icon.svg',
+    shortcut: '/icon.svg',
+    apple: '/icon.svg',
+  },
 };
 
 export default function RootLayout({

@@ -31,8 +31,8 @@ const destinationsData = [
     articleContent:
       "Pura Luhur Uluwatu berdiri megah di atas tebing karang setinggi 70 meter yang menjorok langsung ke Samudera Hindia di ujung barat daya Pulau Bali. Pura ini merupakan salah satu Pura Sad Kahyangan penjaga spiritual Bali. Setiap sore menjelang matahari terbenam, panggung terbuka Uluwatu menggelar pertunjukan Tari Kecak spektakuler dengan latar belakang senja cakrawala.",
     video: {
-      youtubeId: "K4wO0Y18k60",
-      durationSeconds: 420,
+      youtubeId: "m1IUGdK7X0U",
+      durationSeconds: 380,
     },
     priceRange: {
       min: 50000,
@@ -66,8 +66,8 @@ const destinationsData = [
     articleContent:
       "Pantai Kelingking di Nusa Penida terkenal di dunia karena tebing kapur menyerupai dinosaurus T-Rex yang menjorok ke air laut toska. Pemandangan dari atas tebing setinggi 200 meter ini menjadi salah satu panorama paling ikonik di Indonesia.",
     video: {
-      youtubeId: "M8w7c1e3v5E",
-      durationSeconds: 380,
+      youtubeId: "m1IUGdK7X0U",
+      durationSeconds: 345,
     },
     priceRange: {
       min: 10000,
@@ -107,8 +107,8 @@ const destinationsData = [
     articleContent:
       "Beroperasi sejak tahun 1990 di tengah pematang sawah Ubud, Bebek Bengil menyajikan Crispy Duck legendaris dengan bumbu basa genep Bali, sambal matah otentik, dan sayur urap yang renyah dan gurih.",
     video: {
-      youtubeId: "J_Vq8yHjHnU",
-      durationSeconds: 340,
+      youtubeId: "m1IUGdK7X0U",
+      durationSeconds: 310,
     },
     priceRange: {
       min: 95000,
@@ -142,8 +142,8 @@ const destinationsData = [
     articleContent:
       "Resor tebing seluas 90 hektar di Teluk Jimbaran dengan Rock Bar ikonik, kolam renang infinity menghadap Samudera Hindia, dan layanan spa kelas dunia.",
     video: {
-      youtubeId: "4DqvH5gJd28",
-      durationSeconds: 480,
+      youtubeId: "m1IUGdK7X0U",
+      durationSeconds: 290,
     },
     priceRange: {
       min: 3800000,
@@ -177,8 +177,8 @@ const destinationsData = [
     articleContent:
       "Situs Warisan Dunia UNESCO dengan pemandangan 3 teluk berwarna pasir unik di Pulau Padar, serta habitat alami kadal purba terbesar di dunia, Komodo.",
     video: {
-      youtubeId: "Z8b2F9k1a0E",
-      durationSeconds: 620,
+      youtubeId: "m1IUGdK7X0U",
+      durationSeconds: 215,
     },
     priceRange: {
       min: 150000,
@@ -216,8 +216,8 @@ const destinationsData = [
     articleContent:
       "Wae Rebo adalah desa tradisional terpencil di ketinggian 1.200 mdpl Flores. Terkenal dengan 7 rumah kerucut unik bernama Mbaru Niang yang sarat filosofi persaudaraan dan keharmonisan alam.",
     video: {
-      youtubeId: "dQw4w9WgXcQ",
-      durationSeconds: 320,
+      youtubeId: "m1IUGdK7X0U",
+      durationSeconds: 410,
     },
     priceRange: {
       min: 250000,
@@ -250,8 +250,8 @@ const destinationsData = [
     articleContent:
       "Gunung berapi tertinggi kedua di Indonesia dengan puncak 3.726 mdpl. Menyajikan kaldera megah berair biru kehijauan, Segara Anak, dan anak gunung baru Gunung Barujari.",
     video: {
-      youtubeId: "uW4Wv9hG4n0",
-      durationSeconds: 500,
+      youtubeId: "m1IUGdK7X0U",
+      durationSeconds: 460,
     },
     priceRange: {
       min: 150000,
@@ -288,8 +288,8 @@ const destinationsData = [
     articleContent:
       "Mahakarya arsitektur Buddha abad ke-8 yang dibangun dari 2 juta balok batu vulkanik. Dihiasi 2.672 panel relief dan 504 arca Buddha, Candi Borobudur menyajikan pemandangan magis saat matahari terbit di antara stupa-stupanya.",
     video: {
-      youtubeId: "xGqfF28N4mU",
-      durationSeconds: 420,
+      youtubeId: "m1IUGdK7X0U",
+      durationSeconds: 395,
     },
     priceRange: {
       min: 50000,
@@ -322,8 +322,8 @@ const destinationsData = [
     articleContent:
       "Pusat kebudayaan Jawa yang memadukan arsitektur istana Sultan dengan keindahan Taman Sari Water Castle dan lorong bawah tanah Masjid Sumur Gumuling.",
     video: {
-      youtubeId: "xGqfF28N4mU",
-      durationSeconds: 360,
+      youtubeId: "m1IUGdK7X0U",
+      durationSeconds: 330,
     },
     priceRange: {
       min: 15000,
@@ -356,8 +356,8 @@ const destinationsData = [
     articleContent:
       "Gudeg kering khas Jogja yang dimasak dengan kayu bakar selama berjam-jam menggunakan nangka muda, krecek gurih pedas, dan telur bebek pindang legendaris.",
     video: {
-      youtubeId: "69qj8vWp3uA",
-      durationSeconds: 280,
+      youtubeId: "m1IUGdK7X0U",
+      durationSeconds: 270,
     },
     priceRange: {
       min: 25000,
@@ -391,8 +391,8 @@ const destinationsData = [
     articleContent:
       "Pemandangan kaldera kaliber dunia dengan kawah aktif Gunung Bromo, lautan pasir berbisik seluas 10 kilometer persegi, bukit Teletubbies, dan pesona sunrise dari Penanjakan 1.",
     video: {
-      youtubeId: "Z8b2F9k1a0E",
-      durationSeconds: 410,
+      youtubeId: "m1IUGdK7X0U",
+      durationSeconds: 315,
     },
     priceRange: {
       min: 30000,
@@ -424,8 +424,8 @@ const destinationsData = [
     articleContent:
       "Danau kawah vulkanik dari Gunung Patuha yang memiliki air berwarna putih kehijauan surealis dengan bebatuan kapur dan pohon cantigi kering yang eksotis di dataran tinggi Bandung Selatan.",
     video: {
-      youtubeId: "K4wO0Y18k60",
-      durationSeconds: 300,
+      youtubeId: "m1IUGdK7X0U",
+      durationSeconds: 285,
     },
     priceRange: {
       min: 30000,
@@ -458,8 +458,8 @@ const destinationsData = [
     articleContent:
       "Hotel bergaya kolonial Jawa nan elegan yang terletak di tengah hamparan sawah dan perbukitan Menoreh, hanya berjarak beberapa menit dari Candi Borobudur.",
     video: {
-      youtubeId: "4DqvH5gJd28",
-      durationSeconds: 240,
+      youtubeId: "m1IUGdK7X0U",
+      durationSeconds: 260,
     },
     priceRange: {
       min: 1800000,
@@ -497,8 +497,8 @@ const destinationsData = [
     articleContent:
       "Danau vulkanik terbesar di dunia yang terbentuk dari letusan supervolcano 74.000 tahun silam. Di tengahnya terdapat Pulau Samosir dengan kekayaan budaya Batak Toba, Rumah Bolon, dan Makam Raja Sidabutar di Tomok.",
     video: {
-      youtubeId: "uW4Wv9hG4n0",
-      durationSeconds: 450,
+      youtubeId: "m1IUGdK7X0U",
+      durationSeconds: 440,
     },
     priceRange: {
       min: 15000,
@@ -530,8 +530,8 @@ const destinationsData = [
     articleContent:
       "Dijuluki sebagai Yosemite-nya Indonesia, Lembah Harau diapit tebing batu granit vertikal setinggi 100-500 meter dengan hamparan sawah dan 6 air terjun alami nan jernih.",
     video: {
-      youtubeId: "Y4p7g1e2d30",
-      durationSeconds: 450,
+      youtubeId: "m1IUGdK7X0U",
+      durationSeconds: 380,
     },
     priceRange: {
       min: 15000,
@@ -564,8 +564,8 @@ const destinationsData = [
     articleContent:
       "Dikenal sebagai rajanya rendang Minang, menyajikan daging rendang kaya rempah yang empuk, ayam pop khas, dan aneka balado otentik.",
     video: {
-      youtubeId: "X9L1K_H40vE",
-      durationSeconds: 310,
+      youtubeId: "m1IUGdK7X0U",
+      durationSeconds: 320,
     },
     priceRange: {
       min: 35000,
@@ -598,8 +598,8 @@ const destinationsData = [
     articleContent:
       "Salah satu ikon kuliner Palembang yang menyajikan pempek kapal selam, lenjer, dan adaan dari ikan tenggiri segar dengan kuah cuko kental asam manis pedas yang khas.",
     video: {
-      youtubeId: "69qj8vWp3uA",
-      durationSeconds: 210,
+      youtubeId: "m1IUGdK7X0U",
+      durationSeconds: 250,
     },
     priceRange: {
       min: 20000,
@@ -632,8 +632,8 @@ const destinationsData = [
     articleContent:
       "Simbol spiritual, sejarah, dan ketangguhan rakyat Aceh. Dibangun pada masa Kesultanan Aceh abad ke-17 dengan arsitektur perpaduan Mughal-Eropa dan payung hidrolik raksasa nan megah.",
     video: {
-      youtubeId: "xGqfF28N4mU",
-      durationSeconds: 340,
+      youtubeId: "m1IUGdK7X0U",
+      durationSeconds: 360,
     },
     priceRange: {
       min: 0,
@@ -670,8 +670,8 @@ const destinationsData = [
     articleContent:
       "Pusat rehabilitasi orangutan terbesar di dunia di Camp Leakey. Pengunjung menyusuri Sungai Sekonyer menggunakan perahu klotok tradisional di tengah rimba Borneo yang masih murni.",
     video: {
-      youtubeId: "Z8b2F9k1a0E",
-      durationSeconds: 580,
+      youtubeId: "m1IUGdK7X0U",
+      durationSeconds: 520,
     },
     priceRange: {
       min: 150000,
@@ -710,8 +710,8 @@ const destinationsData = [
     articleContent:
       "Surga bahari Kalimantan Timur dengan pulau Sangalaki, Maratua, dan danau purba Kakaban di mana wisatawan dapat berenang bersama ribuan ubur-ubur tanpa sengat yang langka.",
     video: {
-      youtubeId: "J_Vq8yHjHnU",
-      durationSeconds: 490,
+      youtubeId: "m1IUGdK7X0U",
+      durationSeconds: 430,
     },
     priceRange: {
       min: 500000,
@@ -743,8 +743,8 @@ const destinationsData = [
     articleContent:
       "Pasar tradisional di atas aliran Sungai Martapura sejak abad ke-18. Para pedagang yang didominasi kaum ibu menjual hasil bumi menggunakan perahu jukung tradisional dengan sistem barter (Bapanduk).",
     video: {
-      youtubeId: "uW4Wv9hG4n0",
-      durationSeconds: 380,
+      youtubeId: "m1IUGdK7X0U",
+      durationSeconds: 340,
     },
     priceRange: {
       min: 10000,
@@ -777,8 +777,8 @@ const destinationsData = [
     articleContent:
       "Menyajikan Soto Banjar legendaris berkuah bening kaya rempah kapulaga, cengkeh, kayu manis dan susu dengan ketupat, suwiran ayam kampung, perkedel kentang, dinikmati di tepi Sungai Martapura diiringi musik Panting.",
     video: {
-      youtubeId: "69qj8vWp3uA",
-      durationSeconds: 260,
+      youtubeId: "m1IUGdK7X0U",
+      durationSeconds: 275,
     },
     priceRange: {
       min: 30000,
@@ -821,7 +821,7 @@ const destinationsData = [
     articleContent:
       "Kete Kesu adalah desa adat tertua di Tana Toraja dengan deretan rumah adat Tongkonan berukir filosofis, makam gantung purba di tebing cadas, dan patung kayu Tau-Tau.",
     video: {
-      youtubeId: "uW4Wv9hG4n0",
+      youtubeId: "m1IUGdK7X0U",
       durationSeconds: 510,
     },
     priceRange: {
@@ -855,8 +855,8 @@ const destinationsData = [
     articleContent:
       "Resor bintang 4 di pegunungan Rantepao yang mengadopsi kemegahan atap lengkung arsitektur Tongkonan berpadu dengan lanskap hijau sejuk pegunungan.",
     video: {
-      youtubeId: "Q1tW7sK8t50",
-      durationSeconds: 300,
+      youtubeId: "m1IUGdK7X0U",
+      durationSeconds: 290,
     },
     priceRange: {
       min: 900000,
@@ -889,8 +889,8 @@ const destinationsData = [
     articleContent:
       "Surganya para penyelam dunia di kawasan Segitiga Terumbu Karang dengan dinding karang terjal (vertical drop off) sedalam 25-50 meter dan keanekaragaman ratusan spesies ikan karang.",
     video: {
-      youtubeId: "J_Vq8yHjHnU",
-      durationSeconds: 430,
+      youtubeId: "m1IUGdK7X0U",
+      durationSeconds: 435,
     },
     priceRange: {
       min: 50000,
@@ -923,8 +923,8 @@ const destinationsData = [
     articleContent:
       "Kuliner legendaris Makassar yang menyajikan potongan daging sapi empuk dan jeroan dalam kuah rempah kacang tanah kental nan gurih, disantap bersama ketupat daun kelapa dan sambal tauco.",
     video: {
-      youtubeId: "69qj8vWp3uA",
-      durationSeconds: 220,
+      youtubeId: "m1IUGdK7X0U",
+      durationSeconds: 240,
     },
     priceRange: {
       min: 30000,
@@ -962,8 +962,8 @@ const destinationsData = [
     articleContent:
       "Gugusan empat pulau utama (Wangi-Wangi, Kaledupa, Tomia, Binongko) yang menjadi cagar biosfer dunia UNESCO dengan 750 dari 850 spesies koral dunia.",
     video: {
-      youtubeId: "Z8b2F9k1a0E",
-      durationSeconds: 520,
+      youtubeId: "m1IUGdK7X0U",
+      durationSeconds: 495,
     },
     priceRange: {
       min: 150000,
@@ -999,7 +999,7 @@ const destinationsData = [
     articleContent:
       "Benteng pertahanan VOC abad ke-17 berbentuk pentagon di atas bukit Banda Neira. Pulau ini merupakan pusat perdagangan rempah pala dunia pada masa kolonial yang dikelilingi laut biru jernih dan Gunung Api Banda.",
     video: {
-      youtubeId: "xGqfF28N4mU",
+      youtubeId: "m1IUGdK7X0U",
       durationSeconds: 470,
     },
     priceRange: {
@@ -1044,8 +1044,8 @@ const destinationsData = [
     articleContent:
       "Gugusan bukit karst zamrud di atas perairan toska Raja Ampat adalah mahakarya alam terindah di bumi. Merupakan rumah bagi 75% spesies karang dunia, surga manta ray, dan pemandangan spektakuler dari puncak gardu pandang Pianemo.",
     video: {
-      youtubeId: "Z8b2F9k1a0E",
-      durationSeconds: 610,
+      youtubeId: "m1IUGdK7X0U",
+      durationSeconds: 580,
     },
     priceRange: {
       min: 500000,
@@ -1078,8 +1078,8 @@ const destinationsData = [
     articleContent:
       "Lembah pegunungan spektakuler di ketinggian 1.600 mdpl yang menjadi rumah bagi Suku Dani, Lani, dan Yali. Terkenal dengan Festival Budaya Lembah Baliem, tradisi bakar batu, dan rumah Honai tradisional.",
     video: {
-      youtubeId: "uW4Wv9hG4n0",
-      durationSeconds: 530,
+      youtubeId: "m1IUGdK7X0U",
+      durationSeconds: 510,
     },
     priceRange: {
       min: 50000,
@@ -1111,7 +1111,7 @@ const destinationsData = [
     articleContent:
       "Menyantap papeda sagu otentik berpadu dengan gurih asam segarnya Ikan Gabus Danau Sentani Kuah Kuning dan tumis bunga pepaya, langsung di saung terapung tepi Danau Sentani nan tenang.",
     video: {
-      youtubeId: "69qj8vWp3uA",
+      youtubeId: "m1IUGdK7X0U",
       durationSeconds: 270,
     },
     priceRange: {
