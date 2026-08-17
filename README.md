@@ -11,7 +11,9 @@
 > **Platform Terintegrasi Web & Mobile** untuk eksplorasi destinasi wisata, kuliner legendaris, akomodasi, dan cagar budaya Nusantara dengan sistem rekomendasi cerdas, pemetaan geospasial interaktif, dan pemutar video terkurasi.
 
 🌐 **Live Web Application:** [https://nusantara-guide.vercel.app](https://nusantara-guide.vercel.app)  
-📱 **Mobile Platform:** React Native (Expo SDK 54) + EAS Build Standalone APK
+📱 **Mobile Expo Dashboard:** [https://expo.dev/accounts/gildorath/projects/nusantara-guide](https://expo.dev/accounts/gildorath/projects/nusantara-guide)  
+🚀 **Production EAS Update (Expo Go):** [https://expo.dev/accounts/gildorath/projects/nusantara-guide/updates/b79e379d-d01a-4ffc-b8e2-eaf296343d6d](https://expo.dev/accounts/gildorath/projects/nusantara-guide/updates/b79e379d-d01a-4ffc-b8e2-eaf296343d6d)  
+📦 **Direct Install Standalone APK (Android):** [https://expo.dev/accounts/gildorath/projects/nusantara-guide/builds/1e5ce864-1c60-4a49-a15f-6a2fd84fa096](https://expo.dev/accounts/gildorath/projects/nusantara-guide/builds/1e5ce864-1c60-4a49-a15f-6a2fd84fa096)
 
 ---
 
