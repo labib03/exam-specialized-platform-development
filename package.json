@@ -6,9 +6,16 @@
     "dev": "pnpm --filter web dev",
     "build": "pnpm --filter web build",
     "seed": "pnpm --filter web seed",
+    "test:api": "pnpm --filter web test:api",
     "mobile": "pnpm --filter mobile start",
+    "mobile:clean": "pnpm --filter mobile start -c",
     "mobile:android": "pnpm --filter mobile android",
-    "mobile:ios": "pnpm --filter mobile ios"
+    "mobile:ios": "pnpm --filter mobile ios",
+    "mobile:login": "pnpm --filter mobile login",
+    "mobile:init": "pnpm --filter mobile init",
+    "mobile:build:apk": "pnpm --filter mobile build:apk",
+    "mobile:build:prod": "pnpm --filter mobile build:prod",
+    "mobile:deploy": "pnpm --filter mobile deploy"
   },
   "packageManager": "pnpm@10.28.1"
 }
