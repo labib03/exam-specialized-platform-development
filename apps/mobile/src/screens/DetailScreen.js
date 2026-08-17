@@ -9,7 +9,7 @@ import {
   Linking,
   ActivityIndicator,
 } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Image } from 'expo-image';
 import YoutubePlayer from 'react-native-youtube-iframe';
 import {
@@ -27,6 +27,7 @@ import { formatRupiah } from '../utils/constants';
 
 export function DetailScreen({ route, navigation }) {
   const { id } = route.params;
+  const insets = useSafeAreaInsets();
   const { isFavorite, toggleFavorite } = useAuthStore();
   const [destination, setDestination] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -63,16 +64,28 @@ export function DetailScreen({ route, navigation }) {
 
   if (loading) {
     return (
-      <SafeAreaView style={styles.loadingContainer} edges={['top', 'bottom']}>
+      <View
+        style={[
+          styles.loadingContainer,
+          { paddingTop: insets.top, paddingBottom: insets.bottom },
+        ]}
+      >
+        <StatusBar barStyle="dark-content" backgroundColor="#ffffff" />
         <ActivityIndicator size="large" color="#15803d" />
         <Text style={styles.loadingText}>Memuat Destinasi...</Text>
-      </SafeAreaView>
+      </View>
     );
   }
 
   if (!destination) {
     return (
-      <SafeAreaView style={styles.errorContainer} edges={['top', 'bottom']}>
+      <View
+        style={[
+          styles.errorContainer,
+          { paddingTop: insets.top, paddingBottom: insets.bottom },
+        ]}
+      >
+        <StatusBar barStyle="dark-content" backgroundColor="#ffffff" />
         <Text style={styles.errorText}>Destinasi tidak ditemukan.</Text>
         <TouchableOpacity
           style={styles.backButtonCenter}
@@ -80,7 +93,7 @@ export function DetailScreen({ route, navigation }) {
         >
           <Text style={styles.backButtonCenterText}>Kembali</Text>
         </TouchableOpacity>
-      </SafeAreaView>
+      </View>
     );
   }
 
@@ -109,14 +122,22 @@ export function DetailScreen({ route, navigation }) {
   };
 
   return (
-    <SafeAreaView style={styles.container} edges={['top', 'bottom']}>
-      <StatusBar barStyle="dark-content" backgroundColor="#ffffff" />
+    <View style={styles.container}>
+      <StatusBar barStyle="light-content" translucent={true} backgroundColor="transparent" />
 
-      {/* Top Floating App Bar */}
-      <View style={styles.topBar}>
+      {/* Floating Top App Bar with Exact Safe Insets */}
+      <View
+        style={[
+          styles.topBar,
+          {
+            top: insets.top > 0 ? insets.top + 8 : 16,
+          },
+        ]}
+      >
         <TouchableOpacity
           style={styles.iconButton}
           onPress={() => navigation.goBack()}
+          activeOpacity={0.85}
         >
           <ArrowLeft size={20} color="#0f172a" />
         </TouchableOpacity>
@@ -124,6 +145,7 @@ export function DetailScreen({ route, navigation }) {
         <TouchableOpacity
           style={styles.iconButton}
           onPress={handleFavoritePress}
+          activeOpacity={0.85}
         >
           <Heart
             size={20}
@@ -135,15 +157,20 @@ export function DetailScreen({ route, navigation }) {
 
       <ScrollView
         showsVerticalScrollIndicator={false}
-        contentContainerStyle={styles.scrollContent}
+        contentContainerStyle={[
+          styles.scrollContent,
+          { paddingBottom: insets.bottom + 36 },
+        ]}
       >
-        {/* Main Photo Banner */}
+        {/* Main Photo Banner (Full Bleed behind status bar) */}
         <View style={styles.imageBannerContainer}>
           <Image
             source={{ uri: destination.thumbnail }}
             style={styles.imageBanner}
             contentFit="cover"
           />
+          {/* Subtle gradient vignette at top for button readability */}
+          <View style={[styles.topGradientOverlay, { height: insets.top + 60 }]} />
         </View>
 
         {/* Content Body */}
@@ -186,6 +213,7 @@ export function DetailScreen({ route, navigation }) {
             <TouchableOpacity
               style={styles.routeButton}
               onPress={handleOpenNavigation}
+              activeOpacity={0.85}
             >
               <Navigation size={14} color="#ffffff" />
               <Text style={styles.routeButtonText}>Rute Maps</Text>
@@ -226,7 +254,7 @@ export function DetailScreen({ route, navigation }) {
           </View>
         </View>
       </ScrollView>
-    </SafeAreaView>
+    </View>
   );
 }
 
@@ -272,45 +300,52 @@ const styles = StyleSheet.create({
   },
   topBar: {
     position: 'absolute',
-    top: 12,
     left: 16,
     right: 16,
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    zIndex: 50,
+    zIndex: 90,
   },
   iconButton: {
-    width: 40,
-    height: 40,
-    borderRadius: 20,
-    backgroundColor: 'rgba(255, 255, 255, 0.94)',
+    width: 44,
+    height: 44,
+    borderRadius: 22,
+    backgroundColor: 'rgba(255, 255, 255, 0.92)',
     alignItems: 'center',
     justifyContent: 'center',
     shadowColor: '#000',
-    shadowOffset: { width: 0, height: 2 },
-    shadowOpacity: 0.15,
-    shadowRadius: 5,
-    elevation: 4,
+    shadowOffset: { width: 0, height: 3 },
+    shadowOpacity: 0.2,
+    shadowRadius: 6,
+    elevation: 6,
   },
   scrollContent: {
-    paddingBottom: 40,
+    flexGrow: 1,
   },
   imageBannerContainer: {
     width: '100%',
-    height: 280,
+    height: 320,
     backgroundColor: '#0f172a',
+    position: 'relative',
   },
   imageBanner: {
     width: '100%',
     height: '100%',
+  },
+  topGradientOverlay: {
+    position: 'absolute',
+    top: 0,
+    left: 0,
+    right: 0,
+    backgroundColor: 'rgba(0,0,0,0.25)',
   },
   bodyContainer: {
     padding: 20,
     backgroundColor: '#ffffff',
     borderTopLeftRadius: 28,
     borderTopRightRadius: 28,
-    marginTop: -24,
+    marginTop: -28,
   },
   headerMetaRow: {
     flexDirection: 'row',
