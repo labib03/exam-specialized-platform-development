@@ -27,7 +27,13 @@
       },
       "permissions": [
         "ACCESS_COARSE_LOCATION",
-        "ACCESS_FINE_LOCATION"
+        "ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
       ]
     },
     "web": {
@@ -40,6 +46,18 @@
           "locationWhenInUsePermission": "Aplikasi memerlukan akses lokasi Anda untuk menampilkan destinasi terdekat."
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "8fe2d8c3-9b86-4f85-80d4-4f5cf9a632d0"
+      }
+    },
+    "owner": "gildorath",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/8fe2d8c3-9b86-4f85-80d4-4f5cf9a632d0"
+    }
   }
 }
