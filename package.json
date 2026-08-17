@@ -15,6 +15,8 @@
     "mobile:init": "pnpm --filter mobile init",
     "mobile:build:apk": "pnpm --filter mobile build:apk",
     "mobile:build:prod": "pnpm --filter mobile build:prod",
+    "mobile:build:all": "pnpm --filter mobile build:all",
+    "mobile:build:all:preview": "pnpm --filter mobile build:all:preview",
     "mobile:deploy": "pnpm --filter mobile deploy"
   },
   "packageManager": "pnpm@10.28.1"

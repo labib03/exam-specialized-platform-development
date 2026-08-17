@@ -11,6 +11,8 @@
     "init": "npx eas-cli init",
     "build:apk": "npx eas-cli build --platform android --profile preview",
     "build:prod": "npx eas-cli build --platform android --profile production",
+    "build:all": "npx eas-cli build --platform all",
+    "build:all:preview": "npx eas-cli build --platform all --profile preview",
     "deploy": "npx eas-cli update --auto"
   },
   "dependencies": {

@@ -226,7 +226,10 @@ pnpm mobile:init
 # 3. Build Standalone APK Android (Bisa langsung diinstall di HP)
 pnpm mobile:build:apk
 
-# 4. Deploy Over-The-Air Update (OTA)
+# 4. Build Multiplatform Sekaligus (Android + iOS)
+pnpm mobile:build:all
+
+# 5. Deploy Over-The-Air Update (OTA)
 pnpm mobile:deploy
 ```
 
