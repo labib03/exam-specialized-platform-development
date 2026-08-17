@@ -5,7 +5,10 @@
   "scripts": {
     "dev": "pnpm --filter web dev",
     "build": "pnpm --filter web build",
-    "seed": "pnpm --filter web seed"
+    "seed": "pnpm --filter web seed",
+    "mobile": "pnpm --filter mobile start",
+    "mobile:android": "pnpm --filter mobile android",
+    "mobile:ios": "pnpm --filter mobile ios"
   },
   "packageManager": "pnpm@10.28.1"
 }

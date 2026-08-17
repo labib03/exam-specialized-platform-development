@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "NusantaraGuide",
+    "slug": "nusantara-guide",
+    "version": "1.0.0",
+    "newArchEnabled": true,
+    "sdkVersion": "54.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0f172a"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Aplikasi memerlukan izin lokasi untuk menampilkan destinasi terdekat di sekitar Anda."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0f172a"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Aplikasi memerlukan akses lokasi Anda untuk menampilkan destinasi terdekat."
+        }
+      ]
+    ]
+  }
+}
